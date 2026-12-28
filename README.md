@@ -314,3 +314,9 @@ You can extend this workflow in n8n to add:
 | Open vulnerable site | http://localhost:5001 |
 | Scan via API | `POST http://localhost:5002/api/scan` |
 | Health check | `GET http://localhost:5002/api/health` |
+
+---
+
+## 👤 Author
+
+**Shahinsha CK** — [GitHub](https://github.com/shahinsha197) · [LinkedIn](https://www.linkedin.com/in/shahinsha-ck-841923280)
